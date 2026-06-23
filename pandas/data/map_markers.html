@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_04dfce029b9aed062c2243e588fe682b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_04dfce029b9aed062c2243e588fe682b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_04dfce029b9aed062c2243e588fe682b = L.map(
+                "map_04dfce029b9aed062c2243e588fe682b",
+                {
+                    center: [37.566, 126.977],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b610ddc842782e72616114cbd1312c28 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b610ddc842782e72616114cbd1312c28.addTo(map_04dfce029b9aed062c2243e588fe682b);
+        
+    
+            var marker_96cc2170a2b48f492f5aafca8f6fefd9 = L.marker(
+                [37.5796, 126.977],
+                {
+}
+            ).addTo(map_04dfce029b9aed062c2243e588fe682b);
+        
+    
+            var icon_70a1bffe1af1f1b14ee38d8a1ad69458 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d97b70f68be9946e250623a34737cb82 = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_1b36b4de82585ec1050501cedcb6d65f = $(`<div id="html_1b36b4de82585ec1050501cedcb6d65f" style="width: 100.0%; height: 100.0%;"><b>경복궁</b><br>조선의 법궁</div>`)[0];
+                popup_d97b70f68be9946e250623a34737cb82.setContent(html_1b36b4de82585ec1050501cedcb6d65f);
+            
+        
+
+        marker_96cc2170a2b48f492f5aafca8f6fefd9.bindPopup(popup_d97b70f68be9946e250623a34737cb82)
+        ;
+
+        
+    
+    
+            marker_96cc2170a2b48f492f5aafca8f6fefd9.bindTooltip(
+                `<div>
+                     경복궁
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_96cc2170a2b48f492f5aafca8f6fefd9.setIcon(icon_70a1bffe1af1f1b14ee38d8a1ad69458);
+            
+    
+            var marker_84626616b5ec8a0f81ea046aa19655f0 = L.marker(
+                [37.5512, 126.9882],
+                {
+}
+            ).addTo(map_04dfce029b9aed062c2243e588fe682b);
+        
+    
+            var icon_5a731359cf896fc658ec1a83444b6033 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83d3c9bb920c4773c9208b1951c7070a = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_b413a280db9fd9ce52c438ab9a1e63bc = $(`<div id="html_b413a280db9fd9ce52c438ab9a1e63bc" style="width: 100.0%; height: 100.0%;"><b>남산타워</b><br>N서울타워</div>`)[0];
+                popup_83d3c9bb920c4773c9208b1951c7070a.setContent(html_b413a280db9fd9ce52c438ab9a1e63bc);
+            
+        
+
+        marker_84626616b5ec8a0f81ea046aa19655f0.bindPopup(popup_83d3c9bb920c4773c9208b1951c7070a)
+        ;
+
+        
+    
+    
+            marker_84626616b5ec8a0f81ea046aa19655f0.bindTooltip(
+                `<div>
+                     남산타워
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_84626616b5ec8a0f81ea046aa19655f0.setIcon(icon_5a731359cf896fc658ec1a83444b6033);
+            
+    
+            var marker_ad562c9f88bc687440501d42b2d5d608 = L.marker(
+                [37.5741, 126.9862],
+                {
+}
+            ).addTo(map_04dfce029b9aed062c2243e588fe682b);
+        
+    
+            var icon_0a45bb2ab1af12f67d2124798016658a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6d92aeb1683975c7f095a1d8a6e671b = L.popup({
+  "maxWidth": 200,
+});
+
+        
+            
+                var html_2fa1c315825c19b1f5018415970a3a30 = $(`<div id="html_2fa1c315825c19b1f5018415970a3a30" style="width: 100.0%; height: 100.0%;"><b>인사동</b><br>전통문화거리</div>`)[0];
+                popup_c6d92aeb1683975c7f095a1d8a6e671b.setContent(html_2fa1c315825c19b1f5018415970a3a30);
+            
+        
+
+        marker_ad562c9f88bc687440501d42b2d5d608.bindPopup(popup_c6d92aeb1683975c7f095a1d8a6e671b)
+        ;
+
+        
+    
+    
+            marker_ad562c9f88bc687440501d42b2d5d608.bindTooltip(
+                `<div>
+                     인사동
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad562c9f88bc687440501d42b2d5d608.setIcon(icon_0a45bb2ab1af12f67d2124798016658a);
+            
+</script>
+</html>

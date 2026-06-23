@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fa596b026f8afcdb829c27924b5af4e5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fa596b026f8afcdb829c27924b5af4e5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fa596b026f8afcdb829c27924b5af4e5 = L.map(
+                "map_fa596b026f8afcdb829c27924b5af4e5",
+                {
+                    center: [37.53, 126.99],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_795348b2c060712deb50c2cc1e52f4f7 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_795348b2c060712deb50c2cc1e52f4f7.addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            var heat_map_3633385f50c5e4dd1f0533d0fa884579 = L.heatLayer(
+                [[37.4979, 127.0276, 0.9523809523809523], [37.5572, 126.9249, 0.9047619047619048], [37.5553, 126.9364, 0.7619047619047619], [37.4846, 126.929, 0.8333333333333334], [37.4854, 126.9012, 0.6666666666666666], [37.5133, 127.1001, 1.0], [37.5613, 127.0375, 0.6190476190476191], [37.5445, 127.0556, 0.5714285714285714], [37.4812, 126.9528, 0.6904761904761905], [37.4763, 126.9817, 0.8571428571428571]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 13,
+  "radius": 30,
+  "blur": 20,
+}
+            );
+        
+    
+            heat_map_3633385f50c5e4dd1f0533d0fa884579.addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            var circle_marker_3a29927a8df317100b8e30b14f32b783 = L.circleMarker(
+                [37.4979, 127.0276],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_3a29927a8df317100b8e30b14f32b783.bindTooltip(
+                `<div>
+                     강남: 200,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ede5302883e6b7e9bbbbb9fc0fa4a548 = L.circleMarker(
+                [37.5572, 126.9249],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_ede5302883e6b7e9bbbbb9fc0fa4a548.bindTooltip(
+                `<div>
+                     홍대입구: 190,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e2b12845f9b8d3d83f01d395c8314241 = L.circleMarker(
+                [37.5553, 126.9364],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_e2b12845f9b8d3d83f01d395c8314241.bindTooltip(
+                `<div>
+                     신촌: 160,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2119b5805cecd8c92fcd77fa0dab35a9 = L.circleMarker(
+                [37.4846, 126.929],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_2119b5805cecd8c92fcd77fa0dab35a9.bindTooltip(
+                `<div>
+                     신림: 175,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82d0ca37cb6e2413ee8a0036772c145e = L.circleMarker(
+                [37.4854, 126.9012],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_82d0ca37cb6e2413ee8a0036772c145e.bindTooltip(
+                `<div>
+                     구로디지털단지: 140,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e18ca9418424c6fa70ba37035a38d0c = L.circleMarker(
+                [37.5133, 127.1001],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_4e18ca9418424c6fa70ba37035a38d0c.bindTooltip(
+                `<div>
+                     잠실: 210,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2881ba637e34e6a076fe043f38c64e42 = L.circleMarker(
+                [37.5613, 127.0375],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_2881ba637e34e6a076fe043f38c64e42.bindTooltip(
+                `<div>
+                     왕십리: 130,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8c22e69de674748e3e10ae0d1fb31b59 = L.circleMarker(
+                [37.5445, 127.0556],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_8c22e69de674748e3e10ae0d1fb31b59.bindTooltip(
+                `<div>
+                     성수: 120,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b22889d418111db621a27fa879e9e73c = L.circleMarker(
+                [37.4812, 126.9528],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_b22889d418111db621a27fa879e9e73c.bindTooltip(
+                `<div>
+                     서울대입구: 145,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_949fc529bd075362eb8e67e1a6e43319 = L.circleMarker(
+                [37.4763, 126.9817],
+                {"bubblingMouseEvents": true, "color": "darkblue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa596b026f8afcdb829c27924b5af4e5);
+        
+    
+            circle_marker_949fc529bd075362eb8e67e1a6e43319.bindTooltip(
+                `<div>
+                     사당: 180,000명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
